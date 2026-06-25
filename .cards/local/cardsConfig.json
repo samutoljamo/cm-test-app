@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 5,
+    "cardKeyPrefix": "appx",
+    "name": "AppModule",
+    "description": "",
+    "modules": [
+        {
+            "name": "lib",
+            "location": "https://github.com/samutoljamo/cm-test-lib",
+            "private": false,
+            "version": ">=2.0.0"
+        },
+        {
+            "name": "rng",
+            "location": "https://github.com/samutoljamo/cm-test-rng",
+            "private": false,
+            "version": "^1.0.0"
+        }
+    ],
+    "hubs": [
+        {
+            "location": "https://raw.githubusercontent.com/CyberismoCom/cyberismo/main/tools/assets/src/hub/"
+        }
+    ]
+}

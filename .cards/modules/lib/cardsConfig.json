@@ -1,0 +1,20 @@
+{
+    "schemaVersion": 5,
+    "cardKeyPrefix": "lib",
+    "name": "LibModule",
+    "description": "",
+    "version": "2.0.0",
+    "modules": [
+        {
+            "name": "core",
+            "location": "https://github.com/samutoljamo/cm-test-core",
+            "private": false,
+            "version": "~1.1.0"
+        }
+    ],
+    "hubs": [
+        {
+            "location": "https://raw.githubusercontent.com/CyberismoCom/cyberismo/main/tools/assets/src/hub/"
+        }
+    ]
+}

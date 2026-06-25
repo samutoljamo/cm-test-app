@@ -1,0 +1,13 @@
+{
+    "name": "core/fieldTypes/priority",
+    "displayName": "",
+    "dataType": "enum",
+    "enumValues": [
+        {
+            "enumValue": "medium"
+        },
+        {
+            "enumValue": "high"
+        }
+    ]
+}
