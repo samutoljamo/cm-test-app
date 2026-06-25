@@ -3,6 +3,7 @@
     "cardKeyPrefix": "appx",
     "name": "AppModule",
     "description": "",
+    "version": "1.0.0",
     "modules": [
         {
             "name": "lib",
